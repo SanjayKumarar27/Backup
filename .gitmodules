@@ -1,0 +1,6 @@
+[submodule "Backend1"]
+	path = Backend1
+	url = https://github.com/SanjayKumarar27/Konnect-4New.git
+[submodule "Frontend1"]
+	path = Frontend1
+	url = https://github.com/SanjayKumarar27/Konnect4.git
